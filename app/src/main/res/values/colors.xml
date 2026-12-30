@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_screen">#F1F5F9</color>
+    <color name="bg_card">#FFFFFF</color>
+    <color name="bg_card_border">#E2E8F0</color>
+    <color name="bg_input">#F8FAFC</color>
+    <color name="bg_input_border">#CBD5E1</color>
+    <color name="bg_tab_track">#E2E8F0</color>
+    <color name="bg_chip">#EFF6FF</color>
+    <color name="bg_chip_border">#BFDBFE</color>
+    <color name="chip_text">#1D4ED8</color>
+    <color name="bg_secondary_btn">#FFFFFF</color>
+    <color name="bg_secondary_border">#CBD5E1</color>
+
+    <color name="accent">#0F766E</color>
+    <color name="accent_pressed">#0D5D56</color>
+    <color name="divider">#E2E8F0</color>
+
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#475569</color>
+    <color name="text_hint">#94A3B8</color>
+    <color name="text_on_primary">#FFFFFF</color>
+
+    <color name="badge_ok_bg">#DCFCE7</color>
+    <color name="badge_ok_text">#166534</color>
+    <color name="badge_warn_bg">#FEF3C7</color>
+    <color name="badge_warn_text">#92400E</color>
+    <color name="badge_err_bg">#FEE2E2</color>
+    <color name="badge_err_text">#991B1B</color>
+
+    <color name="iface_pill_bg">#CCFBF1</color>
+    <color name="iface_pill_text">#115E59</color>
+    <color name="danger_icon">#DC2626</color>
+</resources>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">EthIP</string>
+    <string name="subtitle">Manajer IP Ethernet (Resmi Android)</string>
+    <string name="root_missing_msg">Akses root belum diizinkan. Buka KernelSU / SukiSU Manager lalu izinkan root untuk EthIP, kemudian tekan Segarkan.</string>
+    <string name="status_no_root">Perlu Akses Root</string>
+    <string name="status_validated">Terhubung · Tervalidasi</string>
+    <string name="status_no_internet">Terhubung · Tanpa Internet</string>
+    <string name="status_disconnected">Kabel Terputus</string>
+    <string name="mode_static">Static IP</string>
+    <string name="mode_dhcp">DHCP</string>
+    <string name="dhcp_hint">IP, gateway, dan DNS akan diambil otomatis dari router/DHCP server saat Anda menekan Terapkan.</string>
+    <string name="btn_apply">Terapkan</string>
+    <string name="btn_save_profile">Simpan Profil</string>
+    <string name="btn_test_ping">Tes Koneksi</string>
+    <string name="profiles_title">Profil Tersimpan</string>
+    <string name="profiles_empty">Belum ada profil. Isi form lalu tekan Simpan Profil agar mudah berpindah jaringan.</string>
+</resources>
